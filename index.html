@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Default SEO Tags (will be updated dynamically) -->
+    <title>StreamVerse - Your Free Streaming Engine</title>
+    <meta name="description" content="Watch thousands of videos online for free. A fast, modern streaming engine powered by Blogger and GitHub.">
+    <link rel="canonical" href="https://yourusername.github.io/your-repo/">
+
+    <!-- Open Graph Tags (for social sharing) -->
+    <meta property="og:title" content="StreamVerse">
+    <meta property="og:description" content="Watch thousands of videos online for free.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://yourusername.github.io/your-repo/og-image.jpg">
+    <meta property="og:url" content="https://yourusername.github.io/your-repo/">
+
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="main.js"></script>
+    
+    <!-- Placeholder for Dynamic JSON-LD Schema -->
+    <script id="json-ld-schema" type="application/ld+json"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1><a href="/">StreamVerse</a></h1>
+            <div class="controls">
+                <select id="language-filter" aria-label="Filter by language">
+                    <option value="">All Languages</option>
+                    <!-- Options will be populated by JS -->
+                </select>
+                <input type="search" id="search-input" placeholder="Search videos...">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="loader" class="loader"></div>
+        <div id="video-grid" class="video-grid">
+            <!-- Video cards will be injected here -->
+        </div>
+        <div id="pagination">
+            <button id="load-more-btn">Load More</button>
+        </div>
+    </main>
+
+    <!-- Video Modal Player -->
+    <div id="video-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <button id="close-modal-btn" class="close-btn">&times;</button>
+            <div id="modal-player-container"></div>
+            <h2 id="modal-title"></h2>
+            <div id="modal-description"></div>
+            <div id="related-videos-container">
+                <h3>Related Videos</h3>
+                <div id="related-videos-grid" class="related-grid"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 StreamVerse. All content provided by users.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
