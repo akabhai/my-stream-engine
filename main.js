@@ -4,8 +4,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const CONFIG = {
         // ✅ NEW: Add one or more Blogger URLs to this array.
         bloggerUrls: [
-            "YOUR_FIRST_BLOG.blogspot.com", // <-- IMPORTANT: REPLACE
-            "YOUR_SECOND_BLOG.blogspot.com" // <-- ADD MORE AS NEEDED
+            "https://aapkacartoon.blogspot.com/", // <-- IMPORTANT: REPLACE
+            "https://indiandubteam.blogspot.com/",
+            "https://indiananimehindi.blogspot.com/"// <-- ADD MORE AS NEEDED
         ],
         postsPerPage: 12,
         cacheDuration: 24 * 60 * 60 * 1000, // 24 hours
